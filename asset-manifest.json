@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kanban-ui/static/css/main.1f407267.css",
+    "main.js": "/kanban-ui/static/js/main.f5dbc2bd.js",
+    "static/js/787.38f467f1.chunk.js": "/kanban-ui/static/js/787.38f467f1.chunk.js",
+    "index.html": "/kanban-ui/index.html",
+    "main.1f407267.css.map": "/kanban-ui/static/css/main.1f407267.css.map",
+    "main.f5dbc2bd.js.map": "/kanban-ui/static/js/main.f5dbc2bd.js.map",
+    "787.38f467f1.chunk.js.map": "/kanban-ui/static/js/787.38f467f1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f407267.css",
+    "static/js/main.f5dbc2bd.js"
+  ]
+}
